@@ -21,8 +21,8 @@
 | Étudiant 2 : nom, prénom | RAJOHNSON, Udo |
 | Étudiant 2 : numéro étudiant | ETU004840 |
 | Étudiant 2 : user Git | rajohnsonudo-pixel |
-| SGBD choisi (MySQL ou PostgreSQL) |  |
-| Lien du dépôt Git | |
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL |
+| Lien du dépôt Git | https://github.com/Hery004950/ETU4840-4950.git |
 | Date de dernière mise à jour | |
 
 ## Avancement global
@@ -45,7 +45,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
+| [ x ] | Dépôt Git créé et partagé avec l'enseignant | Hery004950 | À faire | readaptation des commandes git |
 | [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
