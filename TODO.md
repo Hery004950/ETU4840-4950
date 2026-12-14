@@ -48,7 +48,7 @@
 | [ x ] | Dépôt Git créé et partagé avec l'enseignant | Hery004950 | fait | readaptation des commandes git |
 | [ x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Hery004950 | fait | l'initialisation de flight etait simple |
 | [ x ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Hery004950 | fait | simple |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [ x ] | Connexion à la base configurée et testée | rajohnsonudo-pixel | fait | blocage car php chercher 127.0.0.1 et non localhost |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
