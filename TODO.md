@@ -46,7 +46,7 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [ x ] | Dépôt Git créé et partagé avec l'enseignant | Hery004950 | À faire | readaptation des commandes git |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
+| [ x ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Hery004950 | À faire | l'initialisation de flight etait simple |
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
